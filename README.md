@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | ![Выбор режима и вход](start.png) | ![Остатки и расходы](dashboard.png) | ![Запись расхода](operation.png) |
 
-Снимки интерфейса 1.0 сделаны в браузере с вымышленными данными. [Скачать видео с примером работы, 22 секунды](https://github.com/CRCError111/FamilyBudget/releases/download/v1.0/FamilyBudget.webm). В ролике показан прежний интерфейс.
+Снимки интерфейса 1.0 сделаны в браузере с вымышленными данными. [Скачать видео о версии 1.0, 32 секунды](https://github.com/CRCError111/FamilyBudget/releases/download/v1.0/FamilyBudget.webm). На примере заправки за 2 000 ₽ показано, как записать расход по карте, проверить остаток, открыть журнал из диаграммы и узнать, сколько осталось до месячного лимита.
 
 ## Что изменилось в 1.0
 
@@ -112,7 +112,7 @@
 | Система | Android 8.0 и новее |
 | Сервер в комплекте | 0.9.1 |
 | Установщик | [FamilyBudget.apk](https://github.com/CRCError111/FamilyBudget/releases/download/v1.0/FamilyBudget.apk) |
-| Демонстрация | [FamilyBudget.webm](https://github.com/CRCError111/FamilyBudget/releases/download/v1.0/FamilyBudget.webm), прежний интерфейс |
+| Демонстрация | [FamilyBudget.webm](https://github.com/CRCError111/FamilyBudget/releases/download/v1.0/FamilyBudget.webm), версия 1.0, 32 секунды, без звука |
 
 SHA-256 установщика
 
